@@ -27,4 +27,4 @@ Qué se necesita?
 
 Para que nuestro SyncAdapter esté funcionando necesitamos cubrir e implementar los siguientes componentes o funcionalidades:
 
-1. [[Base de datos|Base de datos]]
+1. [[Titulo Base de datos|Base de datos]]
