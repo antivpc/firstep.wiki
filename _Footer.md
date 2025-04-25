@@ -1,4 +1,3 @@
----
 **¿Tienes comentarios sobre esta página?** ¡Ayúdanos a mejorar!
 
 * [Abrir un nuevo issue para comentarios](https://github.com/tu-usuario/tu-repositorio/issues/new?assignees=&labels=wiki-feedback&template=general_feedback.md&title=Comentarios sobre [Nombre de la página])
